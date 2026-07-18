@@ -1,0 +1,10 @@
+Q-Latent contains modifications and extensions built on the following research codebases:
+
+- SIM-CoT: https://github.com/InternLM/SIM-CoT
+- CODI: https://github.com/zhenyi4/codi
+- Coconut: https://github.com/facebookresearch/coconut
+
+The repository-level Apache License 2.0 applies to the Q-Latent additions and
+Apache-licensed portions. Files under Coconut/ retain the upstream MIT license;
+see Coconut/LICENSE. Third-party models and datasets keep their own licenses and
+are not redistributed in this repository.

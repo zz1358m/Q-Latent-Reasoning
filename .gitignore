@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials and local configuration
+.env
+*.key
+*token*.txt
+*api_key*.txt
+
+# Models, checkpoints, and experiment tracking
+ckpts/
+outputs/
+results/
+wandb/
+runs/
+logs/
+checkpoint_*
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Local datasets. Keep documentation and tiny examples only.
+data/*
+!data/README.md
+!data/example_*.json
+
+# Generated analysis artifacts
+*.jsonl
+decoded_latent.txt
