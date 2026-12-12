@@ -4,7 +4,7 @@ Official implementation workspace for **Latent Reasoning Methods Have Not Taken 
 
 The public release contains the shared quantizer, Q-CODI, Q-Coconut, their SIM-CoT variants, portable launch scripts, and lightweight tests. Datasets, pretrained weights, checkpoints, caches, and credentials are intentionally not included.
 
-> Repository status: research code release. The quantizer core is covered by CPU tests; full experiment reproduction requires the documented datasets, checkpoints, and CUDA hardware.
+> Repository status: research code release. The quantizer core is covered by CPU tests; full experiment reproduction requires the documented datasets, checkpoints, and CUDA hardware. Pretrained Checkpoints are at https://huggingface.co/zz1358m/Rethinking-Latent-Save
 
 ## Method overview
 
