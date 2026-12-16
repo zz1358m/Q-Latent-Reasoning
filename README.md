@@ -1,6 +1,6 @@
 # Q-Latent
 
-Official implementation workspace for **Latent Reasoning Methods Have Not Taken Advantage of Token Continuity**. Q-Latent studies whether continuous latent reasoning actually needs a high-dimensional continuous channel by inserting a learned vector-quantized bottleneck into CODI- and Coconut-style latent paths.
+Official implementation workspace for [AAAI2027] **Latent Reasoning Methods Have Not Taken Advantage of Token Continuity**. Q-Latent studies whether continuous latent reasoning actually needs a high-dimensional continuous channel by inserting a learned vector-quantized bottleneck into CODI- and Coconut-style latent paths.
 
 The public release contains the shared quantizer, Q-CODI, Q-Coconut, their SIM-CoT variants, portable launch scripts, and lightweight tests. Datasets, pretrained weights, checkpoints, caches, and credentials are intentionally not included.
 
