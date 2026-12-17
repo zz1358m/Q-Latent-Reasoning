@@ -1,6 +1,8 @@
 # Q-Latent
 
-Official implementation workspace for [AAAI2027] **Latent Reasoning Methods Have Not Taken Advantage of Token Continuity**. Q-Latent studies whether continuous latent reasoning actually needs a high-dimensional continuous channel by inserting a learned vector-quantized bottleneck into CODI- and Coconut-style latent paths.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.26220-b31b1b.svg)](https://arxiv.org/abs/2612.26220)
+
+Official implementation workspace for [AAAI2027] [**Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity**](https://arxiv.org/abs/2612.26220). Q-Latent studies whether continuous latent reasoning actually needs a high-dimensional continuous channel by inserting a learned vector-quantized bottleneck into CODI- and Coconut-style latent paths.
 
 The public release contains the shared quantizer, Q-CODI, Q-Coconut, their SIM-CoT variants, portable launch scripts, and lightweight tests. Datasets, pretrained weights, checkpoints, caches, and credentials are intentionally not included.
 
@@ -36,8 +38,8 @@ Q-Latent/
 Python 3.10 or 3.11 is recommended. Full training requires one or more CUDA GPUs; the quantizer unit tests run on CPU.
 
 ```bash
-git clone <your-q-latent-repository-url>
-cd Q-Latent
+git clone https://github.com/zz1358m/Q-Latent-Reasoning.git
+cd Q-Latent-Reasoning
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -104,6 +106,20 @@ Checkpoint numbers depend on the training run. Scripts fail early when a require
 ## Quantizer controls
 
 The common implementation supports shared EMA VQ (`ema`), residual VQ (`rvq`), and per-latent-position VQ (`positionwise`). Important settings are `K`, `VQ_TYPE`, `VQ_NUM_CODEBOOKS`, `VQ_NUM_POSITIONS`, and `VQ_WARMUP_RATIO`. Training logs include VQ loss, perplexity, active-code usage, and quantization error. See [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for the full mapping.
+
+## Citation
+
+```bibtex
+@misc{zheng2026rethinkinglatentreasoningmethods,
+      title={Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity},
+      author={Zhi Zheng and Wei Liu and Wee Sun Lee},
+      year={2026},
+      eprint={2612.26220},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.26220},
+}
+```
 
 ## Acknowledgements and license
 
